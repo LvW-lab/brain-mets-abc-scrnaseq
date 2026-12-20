@@ -1,0 +1,21 @@
+# Data and results stay out of the repository
+results/
+logs/
+*.h5
+*.h5ad
+*.h5Seurat
+*.mtx.gz
+*.tsv.gz
+*.csv.gz
+
+# Notebooks with outputs can embed data
+*.ipynb
+.ipynb_checkpoints/
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+.vscode/
+.idea/
